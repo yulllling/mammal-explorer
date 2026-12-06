@@ -1,0 +1,6 @@
+streamlit==1.67.0
+pandas
+numpy
+plotly
+requests
+Pillow
